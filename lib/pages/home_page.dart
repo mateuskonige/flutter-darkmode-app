@@ -8,11 +8,14 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.blue,
+      backgroundColor: Theme.of(context).colorScheme.surface,
       body: Center(
         child: MyBox(
-          color: Colors.blue[300],
-          child: MyButton(color: Colors.blue[100], onTap: () {}),
+          color: Theme.of(context).colorScheme.primary,
+          child: MyButton(
+            color: Theme.of(context).colorScheme.secondary,
+            onTap: () {},
+          ),
         ),
       ),
     );
